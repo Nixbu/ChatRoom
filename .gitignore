@@ -1,2 +1,8 @@
-/node_modules/
+# Node.js
+node_modules/
+
+# Database
 database.sqlite3
+
+# IDE
+.idea/
